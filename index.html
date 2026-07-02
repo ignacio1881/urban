@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URBAN | Diagnóstico y Mantención - Alto Hospicio</title>
+<style>
+  :root{--amarillo:#FFD600;--negro:#0A0A0A;--gris:#1A1A1A;--gris-claro:#2A2A2A;}
+  *{margin:0;padding:0;box-sizing:border-box;font-family: 'Montserrat', 'Segoe UI', Roboto, sans-serif;}
+  body{background:var(--negro);color:#E0E0E0;line-height:1.6;}
+.container{max-width:1200px;margin:auto;padding:0 20px;}
+
+  header{background:#000;padding:15px 0;border-bottom:3px solid var(--amarillo);position:sticky;top:0;z-index:10;}
+.nav{display:flex;justify-content:space-between;align-items:center;}
+.logo-img{max-height:95px;width:auto;background:#fff;padding:12px 22px;border-radius:12px;}
+.btn-cta{background:var(--amarillo);color:#000;padding:12px 25px;border-radius:8px;text-decoration:none;font-weight:800;transition:.3s;}
+.btn-cta:hover{background:#e6c200;}
+
+.hero{padding:90px 0;text-align:center;background:radial-gradient(circle at 50% 0%, #1a1a1a 0%, #000 60%);}
+.hero h1{font-size:3rem;font-weight:900;margin-bottom:15px;line-height:1.2;}
+.hero h1 span{color:var(--amarillo);}
+.hero p{font-size:1.2rem;color:#aaa;max-width:650px;margin:0 auto 30px;}
+
+.oferta-bar{background:var(--amarillo);color:#000;text-align:center;padding:12px;font-weight:800;font-size:1.1rem;letter-spacing:0.5px;}
+
+.section{padding:70px 0;}
+.section-title{text-align:center;font-size:2.5rem;margin-bottom:40px;font-weight:800;}
+.section-title span{color:var(--amarillo);}
+
+.precios{display:grid;grid-template-columns:repeat(2, 1fr);gap:30px;max-width:800px;margin:auto;}
+.card{background:var(--gris);border:1px solid var(--gris-claro);border-radius:12px;padding:40px;text-align:center;transition:.3s;display:flex;flex-direction:column;justify-content:space-between;min-height:240px;} /* PRECIOS ALINEADOS */
+.card:hover{border-color:var(--amarillo);transform:translateY(-8px);}
+.card h3{font-size:1.5rem;margin-bottom:10px;font-weight:800;}
+.card p{color:#aaa;}
+.precio{font-size:3.5rem;font-weight:900;color:var(--amarillo);margin:15px 0 0;}
+.precio small{font-size:1rem;color:#aaa;font-weight:400;}
+
+.servicios-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:30px;margin-top:40px;max-width:800px;margin-left:auto;margin-right:auto;}
+.serv-item{background:var(--gris);padding:30px;border-radius:12px;border-left:4px solid var(--amarillo);}
+.serv-item h4{font-size:1.2rem;margin-bottom:10px;font-weight:800;}
+
+  /* CARRUSEL CUADRADO 1:1 */
+.carousel{position:relative;max-width:380px;margin:40px auto 0;overflow:hidden;border-radius:12px;border:2px solid var(--gris-claro);background:#fff;aspect-ratio:1/1;}
+.carousel-track{display:flex;height:100%;transition:transform.5s ease-in-out;}
+.carousel-slide{width:100%;flex-shrink:0;display:flex;align-items:center;justify-content:center;padding:15px;}
+.carousel-slide img{max-width:100%;max-height:100%;object-fit:contain;}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);border:none;color:var(--amarillo);font-size:2rem;padding:5px 12px;cursor:pointer;border-radius:50%;z-index:2;}
+.carousel-btn.prev{left:10px;}
+.carousel-btn.next{right:10px;}
+.dots{text-align:center;margin-top:15px;}
+.dot{display:inline-block;width:12px;height:12px;background:#444;border-radius:50%;margin:0 5px;cursor:pointer;transition:.3s;}
+.dot.active{background:var(--amarillo);}
+
+.atributos-scanner{background:var(--gris);padding:40px;border-radius:12px;margin-top:30px;}
+.atributos-scanner h3{text-align:center;margin-bottom:25px;font-size:1.8rem;color:var(--amarillo);font-weight:800;}
+.atributos-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:15px;}
+.atributo{background:#000;padding:15px;border-radius:8px;border-left:3px solid var(--amarillo);font-weight:700;}
+
+  footer{background:#000;text-align:center;padding:40px 20px;color:#666;border-top:1px solid var(--gris-claro);}
+
+  @media(max-width:900px){
+.hero h1{font-size:2.2rem;}
+.logo-img{max-height:75px;}
+.precios,.servicios-grid{grid-template-columns:1fr;}
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <img src="https://i.imgur.com/ghP5bhR.jpeg" alt="URBAN Scanner Logo" class="logo-img">
+      <a href="https://wa.me/56971577675" target="_blank" class="btn-cta">Agendar Ahora</a>
+    </div>
+  </header>
+
+  <div class="oferta-bar">
+    🚨 OFERTA ESPECIAL VÁLIDA HASTA EL 1 DE AGOSTO DE 2026 🚨
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Scanner y Mantención <span>Profesional</span></h1>
+      <p>Servicio a domicilio en Alto Hospicio. Precisión, rapidez y transparencia en cada evaluación, sin que usted deba trasladar su vehículo.</p>
+      <a href="https://wa.me/56971577675" target="_blank" class="btn-cta" style="font-size:1.1rem;padding:15px 30px;">Contactar por WhatsApp +56 9 7157 7675</a>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="section">
+      <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+      <div class="precios">
+        <div class="card">
+          <div>
+            <h3>Diagnóstico Normal</h3>
+            <p>Evaluación solicitada en nuestro domicilio.</p>
+          </div>
+          <div class="precio">$15.000 <small>CLP</small></div>
+        </div>
+        <div class="card" style="border:2px solid var(--amarillo);">
+          <div>
+            <h3>Diagnóstico a Domicilio</h3>
+            <p>Vamos a la ubicación del cliente en Alto Hospicio.</p>
+          </div>
+          <div class="precio">$20.000 <small>CLP</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Tecnología <span>Profesional</span></h2>
+      <div class="servicios-grid">
+        <div class="serv-item">
+          <h4>Equipo Avanzado</h4>
+          <p>Lectura de códigos, datos en vivo, pruebas activas e información de ECU para un diagnóstico exacto.</p>
+        </div>
+        <div class="serv-item">
+          <h4>100% a Domicilio</h4>
+          <p>Atendemos en Alto Hospicio y alrededores. Ahorra tiempo y evita grúas. Nosotros vamos donde estés.</p>
+        </div>
+      </div>
+
+      <!-- CARRUSEL CUADRADO -->
+      <div class="carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide">
+            <img src="https://i.imgur.com/pHbelEz.jpeg" alt="Scanner URBAN 1">
+          </div>
+          <div class="carousel-slide">
+            <img src="https://i.imgur.com/mr1D0oE.png" alt="Scanner URBAN 2">
+          </div>
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+      </div>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+      </div>
+
+      <div class="atributos-scanner">
+        <h3>Características del Equipo</h3>
+        <div class="atributos-grid">
+          <div class="atributo">+40 Funciones</div>
+          <div class="atributo">Amplia Cobertura</div>
+          <div class="atributo">Regeneración y Reinicios</div>
+          <div class="atributo">Restablecimientos Completos</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><b>URBAN Scanner</b> | +56 9 7157 7675 | Alto Hospicio, Chile</p>
+      <p style="margin-top:10px;font-size:.9rem;">Oferta válida hasta el 1 de Agosto 2026. Precios posteriores sujetos a cambio.</p>
+    </div>
+  </footer>
+
+<script>
+  const track = document.querySelector('.carousel-track');
+  const slides = Array.from(track.children);
+  const nextButton = document.querySelector('.carousel-btn.next');
+  const prevButton = document.querySelector('.carousel-btn.prev');
+  const dotsNav = document.querySelector('.dots');
+  const dots = Array.from(dotsNav.children);
+  let currentIndex = 0;
+
+  const moveToSlide = (index) => {
+    track.style.transform = 'translateX(-' + index * 100 + '%)';
+    dots.forEach(dot => dot.classList.remove('active'));
+    dots[index].classList.add('active');
+    currentIndex = index;
+  }
+
+  nextButton.addEventListener('click', () => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    moveToSlide(nextIndex);
+  });
+
+  prevButton.addEventListener('click', () => {
+    const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+    moveToSlide(prevIndex);
+  });
+
+  dotsNav.addEventListener('click', e => {
+    const targetDot = e.target.closest('.dot');
+    if (!targetDot) return;
+    const targetIndex = dots.findIndex(dot => dot === targetDot);
+    moveToSlide(targetIndex);
+  });
+
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    moveToSlide(nextIndex);
+  }, 5000);
+</script>
+
+</body>
+</html>
